@@ -1,0 +1,121 @@
+* {
+  font-family: "Alan Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+    margin-top: 44px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 80px;
+    text-align: center;
+    color:black;
+    background: #226622;
+    background: linear-gradient(90deg, rgba(34, 102, 34, 1) 0%, rgba(255, 247, 247, 1) 50%, rgba(255, 0, 0, 1) 100%);
+}
+
+.link-header {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 29px;
+    cursor: pointer;
+    margin-right: 30px;
+}
+
+.pier-logo {
+    width: 500px;
+    height: 500px;
+    margin-left: 100px;
+    display:inline-block;
+    margin-right: 50px;
+}
+
+section {
+    display: inline-block;
+}
+
+h1 {
+    font-size: 100px;
+    font-weight: 600px;
+    background: #226622;
+    background: linear-gradient(90deg, rgba(34, 102, 34, 1) 0%, rgba(255, 247, 247, 1) 50%, rgba(255, 0, 0, 1) 100%);
+    text-align: center;
+    line-height: 122px;
+}
+
+h2 {
+    font-size: 50px;
+    font-weight: 300px;
+    color: rgb(41, 51, 51);
+}
+
+p {
+    font-size: 30px;
+    font-weight: 100px;
+    color: rgb(41, 51, 51);
+    width: 530px;
+    text-align: justify;
+}
+
+.container {
+    align-items: center;
+    display: flex;
+}
+
+@media (max-width: 768px) {
+    .container { 
+        flex-direction: column;
+        text-align: center;
+    }
+    
+
+    .pier-logo {
+        width: 250px;
+        height: 250px;
+        margin: 0 auto 20px;
+    }
+
+    h1 {
+        font-size: 60px;
+        line-height: 70px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    p {
+        font-size: 20px;
+        width: 90%;
+        margin: 0 auto;
+    }
+    }   
+
+    @media (max-width:480px) {
+        .pier-logo {
+            width: 180px;
+            height: 180px;
+        }
+    
+
+    h1 {
+        font-size: 40px;
+        line-height: 48px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 16px;
+        width: 95%;
+    }
+
+    .link-header {
+        font-size: 18px;
+        margin-right: 15px;
+    }
+}
